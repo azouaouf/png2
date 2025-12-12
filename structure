@@ -1,0 +1,51 @@
+ proposition de structuration des données et des contenus à mettre en valeur sur le site web du Parc National de Gouraya (PNG), basée sur l'analyse de votre fichier :
+1. Page d'Accueil : L'Identité Visuelle et Institutionnelle
+Données clés à afficher immédiatement :
+Le Statut : Parc National (créé en 1984), Réserve de Biosphère de l'UNESCO (MAB) depuis 2004, et Aire Marine Protégée (classée en 2021).
+L'Emplacement : Bejaia, Algérie. (Mentionner les coordonnées géographiques et la superficie : 2080 ha terrestres + 3650 ha marins + extension de la réserve de biosphère à 57 625 ha).
+Le Slogan/Mission (tiré du préambule) : "Un devoir éthique envers l'histoire et les générations futures."
+2. Rubrique : Découvrir le Parc (Patrimoine Naturel)
+C'est le cœur du site. Il faut segmenter les informations très riches du document :
+A. La Biodiversité (Faune & Flore)
+Chiffres clés : 2431 espèces recensées (1429 faune, 1002 flore).
+Espèces Emblématiques (Stars du parc) :
+Faune : Le Singe Magot (Macaca sylvanus - endémique), le Chacal doré, le Porc-épic, le Dauphin commun (partie marine).
+Flore : L'Euphorbe arborescente (patrimoine exceptionnel), Pin d'Alep, Chêne kermès.
+Oiseaux : Rapaces (Faucon pèlerin, Percnoptère), oiseaux marins.
+La Partie Marine : Mettre en avant les herbiers de Posidonie (Posidonia oceanica), le coralligène et les trottoirs à vermets (indicateurs de bonne santé de la mer).
+B. Géologie et Paysages
+Reliefs : Les falaises calcaires (pic des singes, Cap Carbon), le massif karstique.
+Grottes : Mentionner les sites spéléologiques (Grotte des Salamandres, Trous souffleurs, Grotte enchantée/féerique).
+Hydrologie : Le caractère "château d'eau" du massif (bien que les sources soient saisonnières).
+C. Les Écosystèmes Spécifiques
+Le Lac Mézaïa : Une zone humide urbaine de 2,5 ha, riche en oiseaux d'eau et biodiversité, jouant un rôle éducatif.
+Les Falaises maritimes : Habitat unique pour la flore rupestre.
+3. Rubrique : Patrimoine Culturel et Historique
+Le document liste de nombreux sites qu'il faut géolocaliser et décrire :
+Sites Historiques (17 sites) : Fort Gouraya (672m d'altitude), Fort Lemercier, la Muraille Hammadite, le Marabout de Sidi Touati, le Mausolée de Lalla Yemna.
+Sites Pittoresques (9 sites) : Le Pic des Singes, le Cap Carbon (phare), les Aiguades, la pointe des Salines, l'île des Pisans.
+4. Rubrique : Tourisme et Visite (Infos Pratiques)
+Pour guider les visiteurs et gérer les flux (problème de sur-fréquentation mentionné) :
+Les Sentiers de Randonnée : Présenter les itinéraires (Sentier des Crêtes, Sentier botanique Pic des Singes - Cap Carbon, Sentier historique vers le Fort).
+Les Écomusées :
+Musée central (Maison du Parc).
+Musée de Géologie.
+Musée du Savoir-faire local.
+CESP (Centre d'Éducation et de Sensibilisation) du Lac Mézaïa.
+Règlementation : Crucial pour la gestion (Feux interdits, ne pas nourrir les singes, gestion des déchets, respect des zones de pêche).
+Accès : Route du Gouraya, Route des Aiguades, RN 24.
+5. Rubrique : Gestion et Conservation (Pour les chercheurs/étudiants)
+Utiliser les données des Plans de Gestion (IV et V) pour montrer le sérieux de l'institution :
+Zonage : Expliquer les zones (Zone centrale/intégrale, zone tampon, zone de transition) avec une carte interactive.
+Défis et Menaces : Parler ouvertement des incendies, de l'urbanisation et des déchets, et des actions entreprises (reboisement, nettoyage, suivi scientifique).
+Recherche Scientifique : Mettre en avant les thèses, les conventions avec l'université de Bejaïa et les inventaires en cours.
+Développement Durable : Actions avec les riverains (apiculture, oléiculture, distribution de plants).
+6. Fonctionnalités et Documents à intégrer
+Cartographie Interactive : Le document contient des coordonnées Lambert et décrit les limites. Il faut créer une carte Google Maps ou OpenStreetMap montrant les limites du parc, les sentiers et les sites historiques.
+Médiathèque : Photos des paysages, vidéos, et surtout les sons (le document mentionne des émissions radio).
+Téléchargements : Mettre à disposition les brochures, la "Lettre du parc", et des guides pédagogiques pour les écoles.
+Résumé des points forts à "Vendre" sur le site :
+L'alliance Terre-Mer : Un des rares parcs avec une interface marine protégée et des falaises plongeant dans la mer.
+Le Singe Magot : C'est la mascotte, il attire le public.
+L'Histoire : La superposition des époques (Préhistorique, Romaine, Hammadite, Espagnole, Française) sur un même site.
+Proximité Urbaine : Un parc "dans la ville" de Bejaïa, facile d'accès mais fragile.

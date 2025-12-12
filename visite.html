@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visite & Tourisme - Parc National de Gouraya</title>
+    <meta name="description"
+        content="Préparez votre visite au Parc National de Gouraya : sentiers, écomusées et réglementation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">PN Gouraya</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="decouvrir.html">Découvrir</a></li>
+                <li><a href="patrimoine.html">Patrimoine</a></li>
+                <li><a href="visite.html" class="active">Visite</a></li>
+                <li><a href="gestion.html">Gestion</a></li>
+                <li><a href="ressources.html">Ressources</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header" style="background-image: url('assets/les_aiguades.jpg');">
+        <div class="container">
+            <h1>Tourisme & Visite</h1>
+            <p>Infos pratiques pour un séjour inoubliable</p>
+        </div>
+    </header>
+
+    <!-- Contenu -->
+    <section class="section">
+        <div class="container">
+
+            <!-- Sentiers -->
+            <h2 class="section-title">Nos plus beaux sentiers</h2>
+
+            <div class="cards-grid" style="margin-bottom: 60px;">
+                <!-- Trail 1: Yemma Gouraya -->
+                <div class="card">
+                    <img src="assets/fort_gouraya.jpg" alt="Mont Gouraya">
+                    <div class="card-content">
+                        <h3>Mont Gouraya</h3>
+                        <p>L'ascension mythique vers le fort et le mausolée de Yemma Gouraya (672m).</p>
+                        <ul class="tech-sheet">
+                            <li><strong>Durée</strong> <span>4h (A/R)</span></li>
+                            <li><strong>Difficulté</strong> <span>Moyenne</span></li>
+                            <li><strong>Intérêt</strong> <span>Panorama 360°</span></li>
+                        </ul>
+                        <div class="elevation-profile"
+                            style="margin-top: 15px; border-top: 1px solid #eee; padding-top: 10px;">
+                            <small style="color: #666; display: block; margin-bottom: 5px;">Profil Altimétrique
+                                :</small>
+                            <svg viewBox="0 0 100 40" width="100%" height="60" preserveAspectRatio="none">
+                                <defs>
+                                    <linearGradient id="grad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:var(--primary-color);stop-opacity:0.2" />
+                                        <stop offset="100%" style="stop-color:var(--primary-color);stop-opacity:0" />
+                                    </linearGradient>
+                                </defs>
+                                <!-- Ascent 0 -> 100 -->
+                                <path d="M0,40 L20,35 L40,25 L60,15 L80,5 L100,0 L100,40 L0,40"
+                                    style="fill:url(#grad1);stroke:var(--primary-color);stroke-width:2" />
+                                <text x="5" y="38" font-size="6" fill="#666">0m</text>
+                                <text x="85" y="10" font-size="6" fill="#666">672m</text>
+                            </svg>
+                        </div>
+                        <div class="itinerary-details"
+                            style="margin-top: 20px; border-top: 1px dashed #ccc; padding-top: 15px;">
+                            <h4 style="margin-bottom: 10px; font-size: 1rem; color: var(--primary-color);">🗺️
+                                Itinéraire & Carte</h4>
+                            <p style="font-size: 0.85rem; margin-bottom: 15px; font-style: italic; color: #555;">
+                                Départ du parking principal. Suivre le chemin pavé qui serpente à travers la forêt de
+                                chênes-lièges. Passage obligatoire par la "Fontaine des Légendes" à mi-parcours.
+                                L'ascension finale se fait par les escaliers en pierre jusqu'au fort colonial.
+                            </p>
+                            <div class="route-map-visual"
+                                style="border: 1px solid #ddd; border-radius: 5px; overflow: hidden; background: #eefbee;">
+                                <svg viewBox="0 0 300 150" width="100%" height="150">
+                                    <path d="M40,130 Q100,100 80,80 T150,60 T220,40" fill="none" stroke="#2ecc71"
+                                        stroke-width="4" stroke-dasharray="8,4" />
+                                    <circle cx="40" cy="130" r="6" fill="#e74c3c" /><text x="30" y="145"
+                                        font-size="10">Départ</text>
+                                    <circle cx="220" cy="40" r="6" fill="#e74c3c" /><text x="210" y="30"
+                                        font-size="10">Sommet</text>
+                                    <circle cx="150" cy="60" r="4" fill="#3498db" /><text x="155" y="75"
+                                        font-size="8">Fontaine</text>
+                                    <text x="10" y="20" font-size="10" fill="#999">N</text>
+                                    <path d="M15,25 L15,10 L12,14 M15,10 L18,14" stroke="#999" stroke-width="1" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Trail 2: Cap Carbon -->
+                <div class="card">
+                    <img src="assets/cap_carbon.jpg" alt="Cap Carbon">
+                    <div class="card-content">
+                        <h3>Sentier du Cap Carbon</h3>
+                        <p>Balade spectaculaire vers le phare le plus haut du monde.</p>
+                        <ul class="tech-sheet">
+                            <li><strong>Durée</strong> <span>2h</span></li>
+                            <li><strong>Difficulté</strong> <span>Facile/Moyenne</span></li>
+                            <li><strong>Intérêt</strong> <span>Phare & Mer</span></li>
+                        </ul>
+                        <div class="elevation-profile"
+                            style="margin-top: 15px; border-top: 1px solid #eee; padding-top: 10px;">
+                            <small style="color: #666; display: block; margin-bottom: 5px;">Profil Altimétrique
+                                :</small>
+                            <svg viewBox="0 0 100 40" width="100%" height="60" preserveAspectRatio="none">
+                                <!-- Rolling ~220m -->
+                                <path d="M0,20 L20,18 L40,22 L60,19 L80,21 L100,20 L100,40 L0,40"
+                                    style="fill:url(#grad1);stroke:var(--primary-color);stroke-width:2" />
+                                <text x="5" y="38" font-size="6" fill="#666">220m</text>
+                                <text x="85" y="38" font-size="6" fill="#666">225m</text>
+                            </svg>
+                        </div>
+                        <div class="itinerary-details"
+                            style="margin-top: 20px; border-top: 1px dashed #ccc; padding-top: 15px;">
+                            <h4 style="margin-bottom: 10px; font-size: 1rem; color: var(--primary-color);">🗺️
+                                Itinéraire & Carte</h4>
+                            <p style="font-size: 0.85rem; margin-bottom: 15px; font-style: italic; color: #555;">
+                                Sentier en balcon surplombant la Méditerranée. Départ des "Zigs-Zags", traversée du
+                                Tunnel Fleuri. Le chemin longe la falaise avec plusieurs belvédères aménagés avant
+                                d'arriver au pied du phare historique.
+                            </p>
+                            <div class="route-map-visual"
+                                style="border: 1px solid #ddd; border-radius: 5px; overflow: hidden; background: #eefbee;">
+                                <svg viewBox="0 0 300 150" width="100%" height="150">
+                                    <rect x="0" y="80" width="300" height="70" fill="#cceebb" /> <!-- Land -->
+                                    <rect x="0" y="0" width="300" height="80" fill="#bbddff" /> <!-- Sea -->
+                                    <path d="M20,90 C80,85 150,95 200,85 C240,75 270,80 280,70" fill="none"
+                                        stroke="#e67e22" stroke-width="4" stroke-dasharray="8,4" />
+                                    <circle cx="20" cy="90" r="6" fill="#e74c3c" /><text x="20" y="110"
+                                        font-size="10">Départ</text>
+                                    <circle cx="280" cy="70" r="6" fill="#e74c3c" /><text x="260" y="60"
+                                        font-size="10">Phare</text>
+                                    <rect x="130" y="85" width="20" height="10" fill="#555" /><text x="125" y="110"
+                                        font-size="8">Tunnel</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Trail 3: Pic des Singes -->
+                <div class="card">
+                    <img src="assets/pic_des_singes.jpg" alt="Pic des Singes">
+                    <div class="card-content">
+                        <h3>Pic des Singes</h3>
+                        <p>Le sentier Lemercier offre une immersion dans l'habitat du singe Magot.</p>
+                        <ul class="tech-sheet">
+                            <li><strong>Durée</strong> <span>1h30</span></li>
+                            <li><strong>Difficulté</strong> <span>Facile</span></li>
+                            <li><strong>Intérêt</strong> <span>Faune & Flore</span></li>
+                        </ul>
+                        <div class="elevation-profile"
+                            style="margin-top: 15px; border-top: 1px solid #eee; padding-top: 10px;">
+                            <small style="color: #666; display: block; margin-bottom: 5px;">Profil Altimétrique
+                                :</small>
+                            <svg viewBox="0 0 100 40" width="100%" height="60" preserveAspectRatio="none">
+                                <!-- Small ascent then plateau -->
+                                <path d="M0,30 L30,15 L60,10 L80,12 L100,10 L100,40 L0,40"
+                                    style="fill:url(#grad1);stroke:var(--primary-color);stroke-width:2" />
+                                <text x="5" y="38" font-size="6" fill="#666">START</text>
+                                <text x="85" y="10" font-size="6" fill="#666">430m</text>
+                            </svg>
+                        </div>
+                        <div class="itinerary-details"
+                            style="margin-top: 20px; border-top: 1px dashed #ccc; padding-top: 15px;">
+                            <h4 style="margin-bottom: 10px; font-size: 1rem; color: var(--primary-color);">🗺️
+                                Itinéraire & Carte</h4>
+                            <p style="font-size: 0.85rem; margin-bottom: 15px; font-style: italic; color: #555;">
+                                Itinéraire forestier au départ du "Plateau". Sentier large et ombragé idéal pour les
+                                familles. Zone de rencontre fréquente avec les groupes de Magots (attention à vos sacs
+                                !). Arrivée au point de vue panoramique.
+                            </p>
+                            <div class="route-map-visual"
+                                style="border: 1px solid #ddd; border-radius: 5px; overflow: hidden; background: #eefbee;">
+                                <svg viewBox="0 0 300 150" width="100%" height="150">
+                                    <path d="M50,120 Q100,20 180,80 T260,60" fill="none" stroke="#8e44ad"
+                                        stroke-width="4" stroke-dasharray="8,4" />
+                                    <circle cx="50" cy="120" r="6" fill="#e74c3c" /><text x="40" y="140"
+                                        font-size="10">Plateau</text>
+                                    <circle cx="260" cy="60" r="6" fill="#e74c3c" /><text x="250" y="50"
+                                        font-size="10">Pic</text>
+                                    <text x="120" y="50" font-size="20">🐒</text><text x="180" y="100"
+                                        font-size="20">🌲</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Trail 4: Les Aiguades -->
+                <div class="card">
+                    <img src="assets/les_aiguades.jpg" alt="Les Aiguades">
+                    <div class="card-content">
+                        <h3>Promenade des Aiguades</h3>
+                        <p>Descente ombragée vers une crique aux eaux cristallines.</p>
+                        <ul class="tech-sheet">
+                            <li><strong>Durée</strong> <span>1h</span></li>
+                            <li><strong>Difficulté</strong> <span>Très Facile</span></li>
+                            <li><strong>Intérêt</strong> <span>Détente & Baignade</span></li>
+                        </ul>
+                        <div class="elevation-profile"
+                            style="margin-top: 15px; border-top: 1px solid #eee; padding-top: 10px;">
+                            <small style="color: #666; display: block; margin-bottom: 5px;">Profil Altimétrique
+                                :</small>
+                            <svg viewBox="0 0 100 40" width="100%" height="60" preserveAspectRatio="none">
+                                <!-- Descent -->
+                                <path d="M0,5 L30,15 L60,25 L80,35 L100,38 L100,40 L0,40"
+                                    style="fill:url(#grad1);stroke:var(--primary-color);stroke-width:2" />
+                                <text x="5" y="10" font-size="6" fill="#666">HIGH</text>
+                                <text x="85" y="38" font-size="6" fill="#666">0m</text>
+                            </svg>
+                        </div>
+                        <div class="itinerary-details"
+                            style="margin-top: 20px; border-top: 1px dashed #ccc; padding-top: 15px;">
+                            <h4 style="margin-bottom: 10px; font-size: 1rem; color: var(--primary-color);">🗺️
+                                Itinéraire & Carte</h4>
+                            <p style="font-size: 0.85rem; margin-bottom: 15px; font-style: italic; color: #555;">
+                                Descente douce depuis la route principale. Le chemin serpente entre les oliviers
+                                sauvages et les caroubiers. Le bruit de l'eau vous guidera jusqu'à l'anse des Aiguades,
+                                parfaite pour une pause pique-nique.
+                            </p>
+                            <div class="route-map-visual"
+                                style="border: 1px solid #ddd; border-radius: 5px; overflow: hidden; background: #eefbee;">
+                                <svg viewBox="0 0 300 150" width="100%" height="150">
+                                    <path d="M50,30 Q150,30 150,80 T250,120" fill="none" stroke="#2980b9"
+                                        stroke-width="4" stroke-dasharray="8,4" />
+                                    <circle cx="50" cy="30" r="6" fill="#e74c3c" /><text x="40" y="20"
+                                        font-size="10">Route</text>
+                                    <circle cx="250" cy="120" r="6" fill="#e74c3c" /><text x="240" y="140"
+                                        font-size="10">Plage</text>
+                                    <path d="M220,130 L280,130 L270,110 Z" fill="#f1c40f" opacity="0.5" /> <!-- Sand -->
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ecomusées -->
+            <div class="visit-grid">
+                <div class="visit-info" style="grid-column: 1 / -1;">
+                    <h3>Écomusées & Culture</h3>
+                    <p>Pour compléter votre randonnée, découvrez l'histoire et la culture de la région :</p>
+                    <ul style="margin-top: 15px; display: flex; flex-wrap: wrap; gap: 20px;">
+                        <li style="flex: 1 1 45%;">🏛️ <strong>Musée Central :</strong> Maison du Parc.</li>
+                        <li style="flex: 1 1 45%;">🪨 <strong>Musée de Géologie :</strong> Comprendre la formation du
+                            site.</li>
+                        <li style="flex: 1 1 45%;">🧶 <strong>Musée du Savoir-faire local :</strong> Artisanat et
+                            traditions.</li>
+                        <li style="flex: 1 1 45%;">🎓 <strong>CESP Lac Mézaïa :</strong> Centre d'Éducation à
+                            l'Environnement.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Réglementation & Accès -->
+            <div class="about-grid" style="margin-top: 60px;">
+                <div class="rules">
+                    <h3 style="color: var(--primary-color); margin-bottom: 20px;">Règlementation</h3>
+                    <div
+                        style="background: #fff3cd; padding: 20px; border-left: 5px solid #ffc107; border-radius: 5px;">
+                        <p>🚫 <strong>Feux interdits :</strong> Risque d'incendie très élevé.</p>
+                        <p>🚫 <strong>Ne pas nourrir les singes :</strong> Pour leur santé et votre sécurité.</p>
+                        <p>♻️ <strong>Gestion des déchets :</strong> Remportez vos déchets avec vous.</p>
+                        <p>🎣 <strong>Respect des zones de pêche :</strong> Suivre les consignes locales.</p>
+                    </div>
+                </div>
+
+                <div class="access">
+                    <h3 style="color: var(--primary-color); margin-bottom: 20px;">Accès</h3>
+                    <p>Le parc est facilement accessible depuis la ville de Béjaïa :</p>
+                    <ul style="margin-top: 10px;">
+                        <li>🚗 <strong>Route du Gouraya</strong></li>
+                        <li>🚗 <strong>Route des Aiguades</strong></li>
+                        <li>🚗 <strong>RN 24</strong> (Route nationale)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Formulaire -->
+            <div class="contact-form-container"
+                style="margin-top: 60px; max-width: 800px; margin-left: auto; margin-right: auto;">
+                <h3 style="text-align: center;">Nous Contacter</h3>
+                <form class="contact-form">
+                    <input type="text" placeholder="Votre Nom" required>
+                    <input type="email" placeholder="Votre Email" required>
+                    <textarea placeholder="Votre Message" rows="4" required></textarea>
+                    <button type="submit" class="btn-primary" style="width: 100%;">Envoyer</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Parc National de Gouraya. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ressources - Parc National de Gouraya</title>
+    <meta name="description" content="Cartes, documents et médiathèque du Parc National de Gouraya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 12px 25px;
+            border: none;
+            background: #f0f0f0;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+            color: #333;
+        }
+
+        .tab-btn:hover {
+            background: #e0e0e0;
+            transform: translateY(-2px);
+        }
+
+        .tab-btn.active {
+            background: #2ecc71;
+            /* Primary color */
+            color: white;
+            box-shadow: 0 4px 10px rgba(46, 204, 113, 0.3);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.6s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .tech-sheet {
+            text-align: left;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #555;
+            list-style: none;
+            padding: 0;
+            background: #f9f9f9;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .tech-sheet li {
+            margin-bottom: 6px;
+            border-bottom: 1px dotted #ddd;
+            padding-bottom: 4px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .tech-sheet li:last-child {
+            border-bottom: none;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">PN Gouraya</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="decouvrir.html">Découvrir</a></li>
+                <li><a href="patrimoine.html">Patrimoine</a></li>
+                <li><a href="visite.html">Visite</a></li>
+                <li><a href="gestion.html">Gestion</a></li>
+                <li><a href="ressources.html" class="active">Ressources</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header" style="background-image: url('assets/cap_carbon.jpg');">
+        <div class="container">
+            <h1>Ressources & Biodiversité</h1>
+            <p>Découvrez la richesse floristique et faunistique du parc</p>
+        </div>
+    </header>
+
+    <!-- Contenu -->
+    <section class="section">
+        <div class="container">
+
+            <div class="tabs">
+                <button class="tab-btn active" onclick="openTab('flore')">🌲 Flore (20+)</button>
+                <button class="tab-btn" onclick="openTab('faune')">🦅 Faune (20+)</button>
+                <button class="tab-btn" onclick="openTab('docs')">📂 Documents</button>
+            </div>
+
+            <!-- FLORE -->
+            <div id="flore" class="tab-content active">
+                <h2 class="section-title">La Flore du Parc</h2>
+                <div class="cards-grid">
+                    <!-- Arbres -->
+                    <div class="card"><img src="assets/hero_bg.jpg" alt="Pin d'Alep">
+                        <div class="card-content">
+                            <h3>Pin d'Alep</h3>
+                            <p><em>Pinus halepensis</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Pinaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbre</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/hero_bg.jpg" alt="Chêne Liège">
+                        <div class="card-content">
+                            <h3>Chêne Liège</h3>
+                            <p><em>Quercus suber</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Fagaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbre</span></li>
+                                <li><strong>Statut</strong> <span>Protégé</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/pic_des_singes.jpg" alt="Chêne Kermès">
+                        <div class="card-content">
+                            <h3>Chêne Kermès</h3>
+                            <p><em>Quercus coccifera</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Fagaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbre/Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/pic_des_singes.jpg" alt="Caroubier">
+                        <div class="card-content">
+                            <h3>Caroubier</h3>
+                            <p><em>Ceratonia siliqua</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Fabaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbre</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/hero_bg.jpg" alt="Olivier">
+                        <div class="card-content">
+                            <h3>Olivier</h3>
+                            <p><em>Olea europaea</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Oleaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbre</span></li>
+                                <li><strong>Statut</strong> <span>Cultivé/Sauvage</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/les_aiguades.jpg" alt="Peuplier Blanc">
+                        <div class="card-content">
+                            <h3>Peuplier Blanc</h3>
+                            <p><em>Populus alba</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Salicaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbre</span></li>
+                                <li><strong>Statut</strong> <span>Ripisylves</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/hero_bg.jpg" alt="Frêne">
+                        <div class="card-content">
+                            <h3>Frêne</h3>
+                            <p><em>Fraxinus angustifolia</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Oleaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbre</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/hero_bg.jpg" alt="Orme">
+                        <div class="card-content">
+                            <h3>Orme Champêtre</h3>
+                            <p><em>Ulmus campestris</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Ulmaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbre</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Arbustes & Plantes -->
+                    <div class="card"><img src="assets/hero_bg.jpg" alt="Euphorbe Arborescente">
+                        <div class="card-content">
+                            <h3>Euphorbe Arb.</h3>
+                            <p><em>Euphorbia dendroides</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Euphorbiaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Rare/Protégé</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/pic_des_singes.jpg" alt="Lentisque">
+                        <div class="card-content">
+                            <h3>Pistachier Lentisque</h3>
+                            <p><em>Pistacia lentiscus</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Anacardiaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Très Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/hero_bg.jpg" alt="Arbousier">
+                        <div class="card-content">
+                            <h3>Arbousier</h3>
+                            <p><em>Arbutus unedo</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Ericaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card"><img src="assets/pistacia_lentiscus.jpg" alt="Euphorbe Arborescente">
+                        <div class="card-content">
+                            <h3>Euphorbe Arb.</h3>
+                            <p><em>Euphorbia dendroides</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Euphorbiaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Rare/Protégé</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/pistacia_lentiscus.jpg" alt="Lentisque">
+                        <div class="card-content">
+                            <h3>Pistachier Lentisque</h3>
+                            <p><em>Pistacia lentiscus</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Anacardiaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Très Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/cistus_monspeliensis.jpg" alt="Arbousier">
+                        <div class="card-content">
+                            <h3>Arbousier</h3>
+                            <p><em>Arbutus unedo</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Ericaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/myrtus_communis.jpg" alt="Filaire">
+                        <div class="card-content">
+                            <h3>Filaire</h3>
+                            <p><em>Phillyrea media</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Oleaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/myrtus_communis.jpg" alt="Myrte">
+                        <div class="card-content">
+                            <h3>Myrte</h3>
+                            <p><em>Myrtus communis</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Myrtaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Aromatique</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/chamaerops_humilis.jpg" alt="Palmier Nain">
+                        <div class="card-content">
+                            <h3>Palmier Nain</h3>
+                            <p><em>Chamaerops humilis</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Arecaceae</span></li>
+                                <li><strong>Type</strong> <span>Plante</span></li>
+                                <li><strong>Statut</strong> <span>Protégé</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/cistus_monspeliensis.jpg" alt="Ciste de Montpellier">
+                        <div class="card-content">
+                            <h3>Ciste de Montpellier</h3>
+                            <p><em>Cistus monspeliensis</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Cistaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/lavandula_stoechas.jpg" alt="Lavande">
+                        <div class="card-content">
+                            <h3>Lavande Stéchade</h3>
+                            <p><em>Lavandula stoechas</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Lamiaceae</span></li>
+                                <li><strong>Type</strong> <span>Plante</span></li>
+                                <li><strong>Statut</strong> <span>Aromatique</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/teucrium_fruticans.jpg" alt="Buplèvre">
+                        <div class="card-content">
+                            <h3>Buplèvre</h3>
+                            <p><em>Bupleurum plantagineum</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Apiaceae</span></li>
+                                <li><strong>Type</strong> <span>Plante</span></li>
+                                <li><strong>Statut</strong> <span>Endémique</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/asparagus_acutifolius.jpg" alt="Asperge Sauvage">
+                        <div class="card-content">
+                            <h3>Asperge Sauvage</h3>
+                            <p><em>Asparagus acutifolius</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Asparagaceae</span></li>
+                                <li><strong>Type</strong> <span>Plante</span></li>
+                                <li><strong>Statut</strong> <span>Comestible</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/teucrium_fruticans.jpg" alt="Germandrée">
+                        <div class="card-content">
+                            <h3>Germandrée</h3>
+                            <p><em>Teucrium fruticans</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Lamiaceae</span></li>
+                                <li><strong>Type</strong> <span>Arbuste</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/asparagus_acutifolius.jpg" alt="Salsepareille">
+                        <div class="card-content">
+                            <h3>Salsepareille</h3>
+                            <p><em>Smilax aspera</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Smilacaceae</span></li>
+                                <li><strong>Type</strong> <span>Liane</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/posidonia_oceanica.jpg" alt="Posidonie">
+                        <div class="card-content">
+                            <h3>Posidonie</h3>
+                            <p><em>Posidonia oceanica</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Famille</strong> <span>Posidoniaceae</span></li>
+                                <li><strong>Type</strong> <span>Plante Marine</span></li>
+                                <li><strong>Statut</strong> <span>Protégé</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+            <!-- FAUNE -->
+            <div id="faune" class="tab-content">
+                <h2 class="section-title">La Faune du Parc</h2>
+                <div class="cards-grid">
+                    <!-- Mammifères -->
+                    <div class="card"><img src="assets/pic_des_singes.jpg" alt="Singe Magot">
+                        <div class="card-content">
+                            <h3>Singe Magot</h3>
+                            <p><em>Macaca sylvanus</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Classe</strong> <span>Mammifère</span></li>
+                                <li><strong>Statut</strong> <span>En danger</span></li>
+                                <li><strong>Habitat</strong> <span>Forêts/Falaises</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/pic_des_singes.jpg" alt="Chacal Doré">
+                        <div class="card-content">
+                            <h3>Chacal Doré</h3>
+                            <p><em>Canis aureus</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Classe</strong> <span>Mammifère</span></li>
+                                <li><strong>Statut</strong> <span>Commun</span></li>
+                                <li><strong>Habitat</strong> <span>Maquis</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card"><img src="assets/hystrix_cristata.jpg" alt="Porc-épic">
+                        <div class="card-content">
+                            <h3>Porc-épic</h3>
+                            <p><em>Hystrix cristata</em></p>
+                            <ul class="tech-sheet">
+                                <li><strong>Classe</strong> <span>Mammifère</span></li>
+                                <li><strong>Statut</strong> <span>Protégé</span></li>
+                                <li><strong>Habitat</strong> <span>Forêts</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/genetta_genetta.jpg" alt="Genette">
+                    <div class="card-content">
+                        <h3>Genette</h3>
+                        <p><em>Genetta genetta</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Mammifère</span></li>
+                            <li><strong>Statut</strong> <span>Commun</span></li>
+                            <li><strong>Habitat</strong> <span>Maquis</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/herpestes_ichneumon.jpg" alt="Mangouste">
+                    <div class="card-content">
+                        <h3>Mangouste</h3>
+                        <p><em>Herpestes ichneumon</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Mammifère</span></li>
+                            <li><strong>Statut</strong> <span>Commun</span></li>
+                            <li><strong>Habitat</strong> <span>Maquis</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/sus_scrofa.jpg" alt="Sanglier">
+                    <div class="card-content">
+                        <h3>Sanglier</h3>
+                        <p><em>Sus scrofa</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Mammifère</span></li>
+                            <li><strong>Statut</strong> <span>Très Commun</span></li>
+                            <li><strong>Habitat</strong> <span>Forêts</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/pic_des_singes.jpg" alt="Lièvre">
+                    <div class="card-content">
+                        <h3>Lièvre</h3>
+                        <p><em>Lepus capensis</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Mammifère</span></li>
+                            <li><strong>Statut</strong> <span>Commun</span></li>
+                            <li><strong>Habitat</strong> <span>Divers</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/delphinus_delphis.jpg" alt="Dauphin Commun">
+                    <div class="card-content">
+                        <h3>Dauphin Commun</h3>
+                        <p><em>Delphinus delphis</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Mammifère Marin</span></li>
+                            <li><strong>Statut</strong> <span>Protégé</span></li>
+                            <li><strong>Habitat</strong> <span>Mer</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/posidonia_oceanica.jpg" alt="Marsouin">
+                    <div class="card-content">
+                        <h3>Marsouin</h3>
+                        <p><em>Phocoena phocoena</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Mammifère Marin</span></li>
+                            <li><strong>Statut</strong> <span>Rare</span></li>
+                            <li><strong>Habitat</strong> <span>Mer</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Oiseaux -->
+                <div class="card"><img src="assets/hero_bg.jpg" alt="Aigle de Bonelli">
+                    <div class="card-content">
+                        <h3>Aigle de Bonelli</h3>
+                        <p><em>Aquila fasciata</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>Menacé</span></li>
+                            <li><strong>Habitat</strong> <span>Falaises</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card"><img src="assets/falco_peregrinus.jpg" alt="Faucon Pèlerin">
+                    <div class="card-content">
+                        <h3>Faucon Pèlerin</h3>
+                        <p><em>Falco peregrinus</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>Protégé</span></li>
+                            <li><strong>Habitat</strong> <span>Falaises</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/hero_bg.jpg" alt="Vautour Percnoptère">
+                    <div class="card-content">
+                        <h3>Vautour Percnoptère</h3>
+                        <p><em>Neophron percnopterus</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>En danger</span></li>
+                            <li><strong>Habitat</strong> <span>Falaises</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/bubo_bubo.jpg" alt="Grand-duc">
+                    <div class="card-content">
+                        <h3>Grand-duc d'Europe</h3>
+                        <p><em>Bubo bubo</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>Protégé</span></li>
+                            <li><strong>Habitat</strong> <span>Rochers</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/hero_bg.jpg" alt="Chouette Effraie">
+                    <div class="card-content">
+                        <h3>Chouette Effraie</h3>
+                        <p><em>Tyto alba</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>Commun</span></li>
+                            <li><strong>Habitat</strong> <span>Divers</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/hero_bg.jpg" alt="Goéland d'Audouin">
+                    <div class="card-content">
+                        <h3>Goéland d'Audouin</h3>
+                        <p><em>Ichthyaetus audouinii</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>Rare</span></li>
+                            <li><strong>Habitat</strong> <span>Côtes</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/hero_bg.jpg" alt="Cormoran Huppé">
+                    <div class="card-content">
+                        <h3>Cormoran Huppé</h3>
+                        <p><em>Gulosus aristotelis</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>Protégé</span></li>
+                            <li><strong>Habitat</strong> <span>Côtes</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/hero_bg.jpg" alt="Perdrix Gambra">
+                    <div class="card-content">
+                        <h3>Perdrix Gambra</h3>
+                        <p><em>Alectoris barbara</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>Commun</span></li>
+                            <li><strong>Habitat</strong> <span>Maquis</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/chamaeleo_chamaeleo.jpg" alt="Caméléon">
+                    <div class="card-content">
+                        <h3>Caméléon Commun</h3>
+                        <p><em>Chamaeleo chamaeleo</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Reptile</span></li>
+                            <li><strong>Statut</strong> <span>Protégé</span></li>
+                            <li><strong>Habitat</strong> <span>Arbres</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="card"><img src="assets/hero_bg.jpg" alt="Circaète Jean-le-Blanc">
+                    <div class="card-content">
+                        <h3>Circaète Jean-le-Blanc</h3>
+                        <p><em>Circaetus gallicus</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Oiseau</span></li>
+                            <li><strong>Statut</strong> <span>Migrateur</span></li>
+                            <li><strong>Habitat</strong> <span>Forêts</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <!-- Reptiles & Autres -->
+                <div class="card"><img src="assets/testudo_graeca.jpg" alt="Tortue Grecque">
+                    <div class="card-content">
+                        <h3>Tortue Grecque</h3>
+                        <p><em>Testudo graeca</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Reptile</span></li>
+                            <li><strong>Statut</strong> <span>Vulnérable</span></li>
+                            <li><strong>Habitat</strong> <span>Maquis</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card"><img src="assets/lac_mezaia.jpg" alt="Anguille">
+                    <div class="card-content">
+                        <h3>Anguille d'Europe</h3>
+                        <p><em>Anguilla anguilla</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Poisson</span></li>
+                            <li><strong>Statut</strong> <span>En danger</span></li>
+                            <li><strong>Habitat</strong> <span>Lac Mézaïa</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/lac_mezaia.jpg" alt="Gambusie">
+                    <div class="card-content">
+                        <h3>Gambusie</h3>
+                        <p><em>Gambusia affinis</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Poisson</span></li>
+                            <li><strong>Statut</strong> <span>Introduit</span></li>
+                            <li><strong>Habitat</strong> <span>Lac Mézaïa</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card"><img src="assets/lac_mezaia.jpg" alt="Libellule">
+                    <div class="card-content">
+                        <h3>Libellule</h3>
+                        <p><em>Odonata</em></p>
+                        <ul class="tech-sheet">
+                            <li><strong>Classe</strong> <span>Insecte</span></li>
+                            <li><strong>Statut</strong> <span>Divers</span></li>
+                            <li><strong>Habitat</strong> <span>Zones humides</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DOCS -->
+        <div id="docs" class="tab-content">
+            <h2 class="section-title">Documents à Télécharger</h2>
+            <div class="cards-grid">
+                <div class="card" style="text-align: center; padding: 20px;">
+                    <div class="card-content">
+                        <h3 style="font-size: 3rem; margin-bottom: 10px;">📄</h3>
+                        <h3>Inventaire Complet</h3>
+                        <p>Liste exhaustive de la biodiversité (2021).</p>
+                        <a href="#" class="btn-primary" style="margin-top: 20px;">Télécharger PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Parc National de Gouraya. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function openTab(tabName) {
+            var i;
+            var x = document.getElementsByClassName("tab-content");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+                x[i].classList.remove("active");
+            }
+            document.getElementById(tabName).style.display = "block";
+
+            // Allow reflow
+            setTimeout(() => {
+                document.getElementById(tabName).classList.add("active");
+            }, 10);
+
+            // Button states
+            var btns = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < btns.length; i++) {
+                btns[i].classList.remove("active");
+            }
+
+            // Find active button matching tabName logic or just use event listener
+        }
+
+        // Add event listeners to buttons for active state management
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', function () {
+                // Remove active from all btns
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                // Add to clicked
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

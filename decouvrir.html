@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Découvrir le Parc - Parc National de Gouraya</title>
+    <meta name="description"
+        content="Découvrez la biodiversité, la géologie et les écosystèmes du Parc National de Gouraya.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">PN Gouraya</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="decouvrir.html" class="active">Découvrir</a></li>
+                <li><a href="patrimoine.html">Patrimoine</a></li>
+                <li><a href="visite.html">Visite</a></li>
+                <li><a href="gestion.html">Gestion</a></li>
+                <li><a href="ressources.html">Ressources</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header" style="background-image: url('assets/hero_bg.jpg');">
+        <div class="container">
+            <h1>Découvrir le Parc</h1>
+            <p>Un patrimoine naturel exceptionnel entre terre et mer</p>
+        </div>
+    </header>
+
+    <!-- Contenu -->
+    <section class="section">
+        <div class="container">
+
+            <!-- Biodiversité -->
+            <h2 class="section-title">La Biodiversité (Faune & Flore)</h2>
+            <div class="about-text">
+                <p>Le parc abrite une richesse biologique impressionnante avec **2431 espèces recensées** (1429 faune,
+                    1002 flore).</p>
+            </div>
+
+            <div class="bio-content">
+                <div class="bio-item">
+                    <img src="assets/pic_des_singes.jpg" alt="Singe Magot">
+                    <div class="bio-text">
+                        <h3>Faune Emblématique</h3>
+                        <p>Le **Singe Magot** (Macaca sylvanus) est la star du parc. On y trouve aussi le Chacal doré,
+                            le Porc-épic et, en mer, le Dauphin commun.</p>
+                        <p>Les oiseaux ne sont pas en reste avec des rapaces comme le Faucon pèlerin et le Percnoptère.
+                        </p>
+                    </div>
+                </div>
+                <div class="bio-item reverse">
+                    <img src="assets/hero_bg.jpg" alt="Flore">
+                    <div class="bio-text">
+                        <h3>Flore Exceptionnelle</h3>
+                        <p>L'**Euphorbe arborescente** est un patrimoine unique offrant des paysages colorés. On y
+                            trouve également le Pin d'Alep et le Chêne kermès.</p>
+                    </div>
+                </div>
+                <div class="bio-item">
+                    <img src="assets/les_aiguades.jpg" alt="Milieu Marin">
+                    <div class="bio-text">
+                        <h3>La Partie Marine</h3>
+                        <p>Les fonds marins abritent des herbiers de Posidonie (Posidonia oceanica), le coralligène et
+                            les trottoirs à vermets, indicateurs d'une mer en bonne santé.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Géologie -->
+            <h2 class="section-title" style="margin-top: 80px;">Géologie et Paysages</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Reliefs Calcaires</h3>
+                        <p>Des falaises plongeant dans la mer, dont le fameux Pic des Singes et le Cap Carbon.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Grottes</h3>
+                        <p>Un paradis pour la spéléologie : Grotte des Salamandres, Trous souffleurs, Grotte enchantée.
+                        </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Hydrologie</h3>
+                        <p>Le massif agit comme un véritable "château d'eau", alimentant sources et écosystèmes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ecosystèmes -->
+            <h2 class="section-title" style="margin-top: 80px;">Écosystèmes Spécifiques</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Le Lac Mézaïa</h3>
+                    <p>Une zone humide urbaine rare de 2,5 ha. C'est un refuge pour les oiseaux d'eau et un lieu clé
+                        pour l'éducation environnementale.</p>
+                </div>
+                <div class="about-text">
+                    <h3>Les Falaises Maritimes</h3>
+                    <p>Un habitat unique et vertigineux qui abrite une flore rupestre spécialisée, défiant la gravité
+                        au-dessus des flots.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <!-- Carte Interactive -->
+            <h2 class="section-title" style="margin-top: 80px;">Localisation du Parc</h2>
+            <div id="map"
+                style="height: 450px; width: 100%; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); z-index: 1;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Parc National de Gouraya. Tous droits réservés.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="script.js"></script>
+    <script>
+        // Initialize Map
+        document.addEventListener('DOMContentLoaded', () => {
+            if (document.getElementById('map')) {
+                // Coordonnées centrées sur le parc
+                const parkCoords = [36.769, 5.085];
+
+                const map = L.map('map').setView(parkCoords, 13);
+
+                L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+                }).addTo(map);
+
+                // Sites Data
+                const sites = [
+                    // Pittoresques (Green)
+                    { name: "Crête du Djebel Gouraya", coords: [36.7708, 5.0811], category: "Pittoresque" },
+                    { name: "Pic des Singes", coords: [36.7650, 5.0700], category: "Pittoresque" },
+                    { name: "Cap Carbon", coords: [36.7780, 5.1050], category: "Pittoresque" },
+                    { name: "Baie des Aiguades", coords: [36.7600, 5.0990], category: "Pittoresque" },
+                    { name: "Corniche du grand phare", coords: [36.7760, 5.1030], category: "Pittoresque" },
+                    { name: "Pointe des Salines (Tamelaht)", coords: [36.7700, 5.0600], category: "Pittoresque" },
+                    { name: "Pointe Noire", coords: [36.7700, 5.1040], category: "Pittoresque" },
+                    { name: "L’île des Pisans", coords: [36.8256, 4.9977], category: "Pittoresque" },
+                    { name: "La côte Ouest", coords: [36.7900, 5.0000], category: "Pittoresque" },
+
+                    // Historiques (Orange)
+                    { name: "Fort Gouraya", coords: [36.7710, 5.0813], category: "Historique" },
+                    { name: "Muraille Hammadite", coords: [36.7510, 5.0830], category: "Historique" },
+                    { name: "Marabout de Sidi Touati", coords: [36.7650, 5.0850], category: "Historique" },
+                    { name: "Marabout de Sidi Aissa", coords: [36.7700, 5.1000], category: "Historique" },
+                    { name: "L’anse des Aiguades (Hist)", coords: [36.7610, 5.0990], category: "Historique" },
+                    { name: "L’anse de Tamelaht", coords: [36.7710, 5.0620], category: "Historique" },
+                    { name: "Le Bois sacré", coords: [36.7580, 5.0900], category: "Historique" },
+                    { name: "Le bois des Oliviers", coords: [36.7600, 5.0850], category: "Historique" },
+                    { name: "Sidi Yahia", coords: [36.7520, 5.0840], category: "Historique" },
+                    { name: "Le plateau des ruines", coords: [36.7680, 5.0820], category: "Historique" },
+                    { name: "Mausolée de Lalla Yemna", coords: [36.7690, 5.0810], category: "Historique" },
+                    { name: "Le Cap Bouak", coords: [36.7602, 5.1060], category: "Historique" },
+                    { name: "L’île des Pisans (Hist)", coords: [36.8258, 4.9979], category: "Historique" },
+                    { name: "L’aqueduc de Toudja", coords: [36.7550, 5.0800], category: "Historique" },
+                    { name: "Le fort Lemercier", coords: [36.7650, 5.0880], category: "Historique" },
+                    { name: "Tour Doriac", coords: [36.7650, 5.0900], category: "Historique" },
+                    { name: "Fort Clausel", coords: [36.7600, 5.0900], category: "Historique" }
+                ];
+
+                sites.forEach(site => {
+                    const color = site.category === "Pittoresque" ? "#2ecc71" : "#e74c3c";
+
+                    L.circleMarker(site.coords, {
+                        color: color,
+                        fillColor: color,
+                        fillOpacity: 0.8,
+                        radius: 8
+                    })
+                        .addTo(map)
+                        .bindPopup(`<b>${site.name}</b><br><span style="color:${color}">${site.category}</span>`);
+                });
+
+                // Add Legend
+                const legend = L.control({ position: 'bottomright' });
+
+                legend.onAdd = function (map) {
+                    const div = L.DomUtil.create('div', 'info legend');
+                    div.style.backgroundColor = 'white';
+                    div.style.padding = '10px';
+                    div.style.borderRadius = '5px';
+                    div.style.boxShadow = '0 0 15px rgba(0,0,0,0.2)';
+
+                    div.innerHTML = `
+                        <div style="margin-bottom: 5px;"><span style="background:#2ecc71; width: 10px; height: 10px; display: inline-block; border-radius: 50%; margin-right: 5px;"></span>Sites Pittoresques (9)</div>
+                        <div><span style="background:#e74c3c; width: 10px; height: 10px; display: inline-block; border-radius: 50%; margin-right: 5px;"></span>Sites Historiques (17)</div>
+                    `;
+                    return div;
+                };
+
+                legend.addTo(map);
+            }
+        });
+    </script>
+</body>
+
+</html>
